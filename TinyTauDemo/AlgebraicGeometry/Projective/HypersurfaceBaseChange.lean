@@ -23,7 +23,8 @@ The proof follows Tau Ceti's `WeierstrassCurve.isPullback_projModelBaseChange`
 and its chart comparison in `WeierstrassCurve.Projective.chartRingBaseChangeEquiv`,
 from the dependency revision `1f9b4414105d86e487a4ac4c3d3397076a44d0d2`.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `2a0cfce18730a72e3af59be8ebaa793115ffd6d3`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ 2a0cfce18730a72e3af59be8ebaa793115ffd6d3.
 -/
 
 public section

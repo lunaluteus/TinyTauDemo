@@ -15,7 +15,8 @@ import TauCeti.RingTheory.MvPolynomial.CommonZero
 /-!
 # Degree of the map defined by a polynomial plane-curve tuple
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ 0ce794f8b09e1d3bf189ed3c18dd9c1894d2a4a7`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 0ce794f8b09e1d3bf189ed3c18dd9c1894d2a4a7.
 -/
 
 public section

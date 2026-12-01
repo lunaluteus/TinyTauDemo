@@ -18,7 +18,8 @@ public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 The graded quotient by the homogeneous Fermat equation defines a closed
 subscheme of the projective plane. The coordinate opens cover it, and it is
 integral over an algebraically closed field of characteristic zero in positive degree.
-See `/roadmap/index.qmd#prp-fermat-genus` @ `37a7f8d27fa89d22d5baf9d53ec026b2f30e9aba`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ 37a7f8d27fa89d22d5baf9d53ec026b2f30e9aba.
 -/
 
 public section

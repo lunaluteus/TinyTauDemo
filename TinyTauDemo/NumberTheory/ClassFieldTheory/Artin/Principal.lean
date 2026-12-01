@@ -16,7 +16,8 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.CharacterCarry
 Testing the product with a Galois character turns it into the sum of the local invariants of a
 global carry class. The Brauer sum formula gives the principal-idele product formula.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

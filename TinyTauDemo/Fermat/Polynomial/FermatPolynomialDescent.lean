@@ -19,7 +19,8 @@ import TinyTauDemo.Fermat.Integer.Kummer.LinearFactorIdeals
 Over an algebraic closure, each cyclotomic linear factor of a primitive solution is an
 exact power. A linear relation between three such factors yields another primitive
 solution of strictly smaller maximum coordinate degree.
-See `/roadmap/index.qmd#thm-flt-poly-descent @ e6948e59762aefc93f2682cc4ae15df0e0811a14`.
+See [roadmap](../roadmap/index.html#thm-flt-poly-descent)
+@ e6948e59762aefc93f2682cc4ae15df0e0811a14.
 -/
 
 public section

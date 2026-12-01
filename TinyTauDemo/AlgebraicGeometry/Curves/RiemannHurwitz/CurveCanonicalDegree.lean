@@ -20,7 +20,8 @@ line bundle scales by the extension degree in characteristic zero. Over
 algebraically closed constants the correction term is the sum of the
 local ramification indices minus one.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `9b9ee87967b2eead614c7f821927fa415c834846`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 9b9ee87967b2eead614c7f821927fa415c834846.
 -/
 
 public section

@@ -16,7 +16,8 @@ the infinite places. Its kernel consists of local powers at those places and has
 arbitrary components at the other places of R. This is the local index in
 Milne, Class Field Theory, VII, Lemma 6.6.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4b1f3f0413961ce8beedec28624e3b30bc10505f`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4b1f3f0413961ce8beedec28624e3b30bc10505f.
 -/
 
 public section

@@ -14,7 +14,8 @@ public import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
 The DVR valuation of the image of a uniformizer is the place ramification
 index. This identifies the relative differential length with the local
 contribution to the tame different.
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `b73a2cb4cf6f8a5b848f4016cc46b4611bb200a2`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ b73a2cb4cf6f8a5b848f4016cc46b4611bb200a2.
 -/
 
 public section

@@ -20,7 +20,8 @@ The local symbols of an idele are trivial at almost every finite place. Their pr
 archimedean symbols kills idele norms. Single-place ideles give the decomposition automorphisms,
 so Frobenius generation gives surjectivity for solvable Galois extensions.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

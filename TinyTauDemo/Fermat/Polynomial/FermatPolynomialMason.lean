@@ -15,7 +15,8 @@ import TinyTauDemo.Algebra.Polynomial.MasonStothers
 
 The degree bound applied to a primitive triple's powers contradicts the fact that taking
 positive powers leaves the radical unchanged.
-See `/roadmap/index.qmd#cor-flt-poly-mason @ 2cb275d155cd00febb336ca0c8bcdd1884eb5449`.
+See [roadmap](../roadmap/index.html#cor-flt-poly-mason)
+@ 2cb275d155cd00febb336ca0c8bcdd1884eb5449.
 -/
 
 namespace TinyTauDemo

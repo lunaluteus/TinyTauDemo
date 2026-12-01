@@ -17,7 +17,8 @@ public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 
 This generalizes the projective construction and affine chart proofs for
 the Fermat equation in `TinyTauDemo.FermatProjective` and `TinyTauDemo.FermatCharts`.
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ 2a0cfce18730a72e3af59be8ebaa793115ffd6d3`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 2a0cfce18730a72e3af59be8ebaa793115ffd6d3.
 -/
 
 public section

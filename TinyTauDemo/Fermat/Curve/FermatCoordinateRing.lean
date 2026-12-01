@@ -17,7 +17,8 @@ import TauCeti.Algebra.MvPolynomial.Units
 Dehomogenization preserves the degree of the Fermat polynomial. Its affine
 irreducibility therefore gives homogeneous irreducibility over an algebraically
 closed field of characteristic zero.
-See `/roadmap/index.qmd#prp-fermat-genus` @ `37a7f8d27fa89d22d5baf9d53ec026b2f30e9aba`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ 37a7f8d27fa89d22d5baf9d53ec026b2f30e9aba.
 -/
 
 public section

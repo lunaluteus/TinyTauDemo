@@ -17,7 +17,8 @@ with the scalar extension of the original stalk. The induced pullback of
 differentials becomes the first map of Kähler transitivity. Taking stalks
 preserves the cokernel and identifies it with relative Kähler differentials.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `6a5e0c4054932c37eb1c977c31a738196704b232`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 6a5e0c4054932c37eb1c977c31a738196704b232.
 -/
 
 public section

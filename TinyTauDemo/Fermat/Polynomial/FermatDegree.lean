@@ -15,7 +15,8 @@ The degree of the reduced ratio `x / z` is the maximum coordinate degree.
 The affine Fermat projection has degree `n` over the first coordinate,
 so the tower law gives the degree of the inclusion of the field generated
 by the two normalized coordinates.
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ baac39b56ab0e308195904f79c46c65fadbb5c32`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ baac39b56ab0e308195904f79c46c65fadbb5c32.
 -/
 
 public section

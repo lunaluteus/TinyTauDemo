@@ -16,7 +16,8 @@ Each rational-prime factor of the Dedekind zeta function groups the primes
 over that prime. Away from the conductor, the inertia degree gives the
 matching product over all Dirichlet characters.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `19d05f674280fce4d59c513fd4da7aafdc84ca61`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 19d05f674280fce4d59c513fd4da7aafdc84ca61.
 -/
 
 public section

@@ -19,7 +19,8 @@ import TinyTauDemo.Fermat.Integer.Kummer.LinearFactorIdeals
 Differences of distinct prime-order roots of unity control common prime divisors
 of Fermat's cyclotomic linear factors. Outside those primes, the product identity
 forces each principal factor ideal to be an exact power.
-See `/roadmap/index.qmd#prp-unified-coprimality @ 608cc7a4090f010da6b864561df46fa13106e996`.
+See [roadmap](../roadmap/index.html#prp-unified-coprimality)
+@ 608cc7a4090f010da6b864561df46fa13106e996.
 -/
 
 public section

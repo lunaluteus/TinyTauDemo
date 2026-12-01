@@ -15,7 +15,8 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 When a character kills the integral finite ideles and has the kernel of an Artin map, the
 finite local symbols kill the units at each place. This gives unramifiedness.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

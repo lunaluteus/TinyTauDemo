@@ -15,7 +15,8 @@ import TinyTauDemo.Fermat.Curve.FermatEquation
 
 Tau Ceti's genus theorem for homogeneous plane equations applies to the Fermat polynomial
 because its partial derivatives have no common nonzero zero.
-See `/roadmap/index.qmd#prp-fermat-genus @ 043043ffcec6f4232273321a224bc7d77c9ec441`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ 043043ffcec6f4232273321a224bc7d77c9ec441.
 -/
 
 namespace TinyTauDemo

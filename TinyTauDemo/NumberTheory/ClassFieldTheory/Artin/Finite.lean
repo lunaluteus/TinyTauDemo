@@ -19,7 +19,8 @@ The absolute local Artin map restricts to the abelianized decomposition group an
 the abelianized global Galois group. For abelian extensions the completed norm group is its
 kernel. The symbol detects unramifiedness through the units of the completed integer ring.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

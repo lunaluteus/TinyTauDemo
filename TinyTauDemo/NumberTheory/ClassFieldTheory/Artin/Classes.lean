@@ -15,7 +15,8 @@ The product formula makes the Artin product descend to idele classes. In abelian
 the result is a surjection to the Galois group. Its kernel is the norm group whenever the norm
 index divides the degree, in particular in prime degree.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

@@ -18,7 +18,8 @@ Its coefficient of `X₀^n` is one, so a constant factor after extending coeffic
 already comes from an integer unit. The projective model is integral over any
 characteristic-zero domain by integrality of its cone coordinate ring.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `2a0cfce18730a72e3af59be8ebaa793115ffd6d3`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ 2a0cfce18730a72e3af59be8ebaa793115ffd6d3.
 -/
 
 public section

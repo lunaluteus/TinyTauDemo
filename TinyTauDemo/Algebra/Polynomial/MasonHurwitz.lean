@@ -19,7 +19,8 @@ import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 The cover given by the reduced rational function `a / c` has degree equal to the
 largest coordinate degree. The finite places over zero, one, and infinity belong
 to the zero divisor of the radical of `a * b * c`. There is at most one more place.
-See `/roadmap/index.qmd#rem-mason-hurwitz-bridge` @ `d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa`.
+See [roadmap](../roadmap/index.html#rem-mason-hurwitz-bridge)
+@ d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa.
 -/
 
 public section

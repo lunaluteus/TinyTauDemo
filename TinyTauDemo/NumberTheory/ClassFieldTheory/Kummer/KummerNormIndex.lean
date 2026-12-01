@@ -17,7 +17,8 @@ The exact local index divides by the contribution of the principal S-units.
 The local power principle computes that contribution by ordinary S-unit powers.
 The resulting idele-class index bounds the norm index in Milne VII, §6.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4b1f3f0413961ce8beedec28624e3b30bc10505f`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4b1f3f0413961ce8beedec28624e3b30bc10505f.
 -/
 
 public section

@@ -12,7 +12,8 @@ public import Mathlib.NumberTheory.Bernoulli
 
 A finite table evaluated by the kernel implements the rational Bernoulli
 recurrence. This gives the arithmetic side of Kummer's criterion below 100.
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `fab7b51d4239cbeaf0648041d4b248414760312d`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ fab7b51d4239cbeaf0648041d4b248414760312d.
 -/
 
 public section

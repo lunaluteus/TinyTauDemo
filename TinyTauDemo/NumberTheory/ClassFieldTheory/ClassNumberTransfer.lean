@@ -17,7 +17,8 @@ Cauchy's theorem then relates prime divisors of the class numbers to those of
 the kernel of the relative norm, provided the prime is coprime to the extension degree.
 The same coprimality excludes that prime from the order of the norm cokernel.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4e4554e0be56c8c2d2c6edbca48ac7d6ed9e4f16`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4e4554e0be56c8c2d2c6edbca48ac7d6ed9e4f16.
 -/
 
 public section

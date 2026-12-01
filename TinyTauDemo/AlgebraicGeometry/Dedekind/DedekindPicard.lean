@@ -18,7 +18,8 @@ On the spectrum of a Dedekind domain, the order of a rational function at a
 codimension-one point is the adic order of the corresponding prime ideal.
 Reindexing divisors therefore identifies the ideal class group with the Picard group.
 An ideal whose prime exponents give the divisor `D` determines the line bundle `𝒪(-D)`.
-See `/roadmap/index.qmd#rem-scheme-dedekind @ 6c898bb09f74494b1e1688ff9200e2195612718c`.
+See [roadmap](../roadmap/index.html#rem-scheme-dedekind)
+@ 6c898bb09f74494b1e1688ff9200e2195612718c.
 -/
 
 public section

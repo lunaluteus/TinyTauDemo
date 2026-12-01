@@ -20,7 +20,8 @@ Evaluating characters at one group element gives each root of unity of the
 appropriate order with equal multiplicity. This computes the product of the
 linear Euler factors, including the Dirichlet-character specialization.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `19d05f674280fce4d59c513fd4da7aafdc84ca61`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 19d05f674280fce4d59c513fd4da7aafdc84ca61.
 -/
 
 public section

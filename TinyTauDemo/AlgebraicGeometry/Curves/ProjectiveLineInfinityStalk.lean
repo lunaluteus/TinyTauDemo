@@ -19,7 +19,8 @@ coordinate `X₀/X₁`. The stalk is the localization of the polynomial ring at 
 The image of its uniformizer in the function field is the reciprocal of the
 first chart's affine coordinate.
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall` @ `4d403603cffec9de98dce6a57245c0b9a8671286`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 4d403603cffec9de98dce6a57245c0b9a8671286.
 -/
 
 public section

@@ -17,7 +17,8 @@ At closed points the relative differential length is the ramification index
 minus one. The ramification divisor gives finite support, so the relative
 sheaf is the product of the skyscraper sheaves of its ramified stalks.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `47de891dbad61dd2d022f66f89e9d847d1294027`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 47de891dbad61dd2d022f66f89e9d847d1294027.
 -/
 
 public section

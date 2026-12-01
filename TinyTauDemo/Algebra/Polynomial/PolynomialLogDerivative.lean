@@ -17,7 +17,8 @@ Mathlib defines the universal Kähler derivation and identifies the Kähler diff
 the polynomial algebra with the free module on the differential of `X`. We use polynomial
 differentiation to express the logarithmic derivative of a split polynomial in terms of its
 distinct roots and their multiplicities.
-See `/roadmap/index.qmd#def-kahler-log-deriv @ 635eb9e5ecf5fa452a2ad4cdc26e365576f0ae7d`.
+See [roadmap](../roadmap/index.html#def-kahler-log-deriv)
+@ 635eb9e5ecf5fa452a2ad4cdc26e365576f0ae7d.
 -/
 
 public section

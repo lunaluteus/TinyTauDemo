@@ -17,7 +17,8 @@ import Mathlib.RingTheory.Localization.FractionRing
 /-!
 # Function field of an affine Fermat chart
 
-See `/roadmap/index.qmd#prp-fermat-genus` @ `b2c9a29565e4747906e07cca00173aa6354b72f0`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ b2c9a29565e4747906e07cca00173aa6354b72f0.
 -/
 
 public section

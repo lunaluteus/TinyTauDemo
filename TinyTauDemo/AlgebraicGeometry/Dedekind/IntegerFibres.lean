@@ -15,7 +15,8 @@ public import Mathlib.RingTheory.Ideal.Int
 The scheme-theoretic fibre over the closed point `(p)` of the integer spectrum
 is the base change to the field `ZMod p`.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `cee501fadd7e1d00992825b62fa0edeae19d4e50`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ cee501fadd7e1d00992825b62fa0edeae19d4e50.
 -/
 
 public section

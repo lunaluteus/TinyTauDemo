@@ -22,7 +22,8 @@ rings: express the equation as a monic polynomial in the first coordinate, and u
 compatibility of monic division with coefficient maps. Over a characteristic-zero domain,
 extend coefficients to the algebraic closure of its fraction field to prove integrality.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface @ 8b15d73ad96ab5091df8cf67cc1af9bd0caa8263`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ 8b15d73ad96ab5091df8cf67cc1af9bd0caa8263.
 -/
 
 public section

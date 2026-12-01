@@ -14,7 +14,8 @@ import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
 
 The pullback of differentials along a morphism over an affine base agrees
 on germs with the Kähler differential map of the corresponding local rings.
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `b73a2cb4cf6f8a5b848f4016cc46b4611bb200a2`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ b73a2cb4cf6f8a5b848f4016cc46b4611bb200a2.
 -/
 
 public section

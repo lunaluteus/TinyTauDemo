@@ -22,7 +22,8 @@ valuation ring. The absolute differential stalk is free of rank one, and the
 residue field is finite separable over the base field in characteristic zero.
 These facts give the length formula for a dominant map of smooth curves.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `82b6a524e4181b9a17b86406e8500becee53a4f0`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 82b6a524e4181b9a17b86406e8500becee53a4f0.
 -/
 
 public section

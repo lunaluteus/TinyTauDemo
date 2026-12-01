@@ -18,7 +18,8 @@ import TinyTauDemo.Fermat.Integer.Kummer.KummerTranslatedRoot
 
 A nontrivial automorphism changes the translated Kummer root by a unit. The translated
 root is integral, so this excludes the automorphism from inertia at every prime.
-See `/roadmap/index.qmd#rem-kummer-unit-proof @ a52492b8f33f733e4b629d020fd9c912797d6a97`.
+See [roadmap](../roadmap/index.html#rem-kummer-unit-proof)
+@ a52492b8f33f733e4b629d020fd9c912797d6a97.
 -/
 
 public section

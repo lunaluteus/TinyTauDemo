@@ -24,7 +24,8 @@ the Kummer radicand modulo pth powers. Its principal ideal is a pth power,
 and if its root ideal is principal the cyclotomic unit decomposition forces
 a primitive root of order p squared in the unramified extension.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77.
 -/
 
 public section

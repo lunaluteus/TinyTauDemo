@@ -23,7 +23,8 @@ rational integer modulo the prime is a power of an integral unit of that exponen
 The translated Kummer root makes the extension unramified, so regularity and the
 first fundamental inequality force its degree to be one.
 
-See `/roadmap/index.qmd#lem-kummer-unit` @ `ccf9193b87c3db948557ea5cf0a099894deb3498`.
+See [roadmap](../roadmap/index.html#lem-kummer-unit)
+@ ccf9193b87c3db948557ea5cf0a099894deb3498.
 -/
 
 public section

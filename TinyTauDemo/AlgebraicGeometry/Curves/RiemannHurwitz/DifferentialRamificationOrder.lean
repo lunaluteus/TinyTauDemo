@@ -16,7 +16,8 @@ The order of that scalar is the length of the stalk of its cokernel.
 For differential pullback on smooth curves in characteristic zero, this order
 is the ramification index minus one.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `82b6a524e4181b9a17b86406e8500becee53a4f0`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 82b6a524e4181b9a17b86406e8500becee53a4f0.
 -/
 
 public section

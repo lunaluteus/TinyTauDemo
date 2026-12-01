@@ -16,7 +16,8 @@ import TinyTauDemo.Fermat.Polynomial.FermatAffineEval
 /-!
 # Degree of the polynomial-coordinate map to the Fermat curve
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ b87f50dc05d3e4cdf59e8fd97e1a93d6eb8e8bc8`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ b87f50dc05d3e4cdf59e8fd97e1a93d6eb8e8bc8.
 -/
 
 public section

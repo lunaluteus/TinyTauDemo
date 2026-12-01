@@ -20,7 +20,8 @@ The last affine chart gives the map defined by the ratio `X/Z`. The map extends
 uniquely to the curve. The extension has degree equal to the exponent, as is
 computed on the function fields of the two affine charts.
 
-See `/roadmap/index.qmd#prp-fermat-genus` @ `baac39b56ab0e308195904f79c46c65fadbb5c32`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ baac39b56ab0e308195904f79c46c65fadbb5c32.
 -/
 
 public section

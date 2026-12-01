@@ -17,7 +17,8 @@ A dominant morphism from the projective line would force the genus of the
 Fermat curve to be zero by Riemann–Hurwitz. In degree at least three its
 genus is positive.
 
-See `/roadmap/index.qmd#thm-flt-geometric` @ `65b292ea5da1634b3c772334122a6faf23a1e68a`.
+See [roadmap](../roadmap/index.html#thm-flt-geometric)
+@ 65b292ea5da1634b3c772334122a6faf23a1e68a.
 -/
 
 public section

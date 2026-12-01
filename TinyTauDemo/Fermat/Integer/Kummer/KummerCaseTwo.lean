@@ -25,7 +25,8 @@ import Mathlib.RingTheory.PrincipalIdealDomain
 
 The three factors of indices zero, one, and two supply a smaller solution.
 Kummer's unit lemma makes the unit in the new equation a `p`th power.
-See `/roadmap/index.qmd#thm-kummer-case-2` @ `39a5e9289c026f947635d7044187c1ed7df34ac3`.
+See [roadmap](../roadmap/index.html#thm-kummer-case-2)
+@ 39a5e9289c026f947635d7044187c1ed7df34ac3.
 -/
 
 public section

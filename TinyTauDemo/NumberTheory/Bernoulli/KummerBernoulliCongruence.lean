@@ -14,7 +14,8 @@ For positive even indices prime to the modulus prime, the first Kummer
 congruence follows from Faulhaber's formula and multiplication of nonzero
 residues by a primitive root.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `60aea9909644d4d0d0ae3a81b56460003cbcd3b6`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 60aea9909644d4d0d0ae3a81b56460003cbcd3b6.
 -/
 
 public section

@@ -19,7 +19,8 @@ import TauCeti.RingTheory.Spectrum.Prime.Topology
 # Coordinate morphisms to a projective hypersurface
 
 The coordinate map generalizes the construction for Fermat tuples.
-See `/roadmap/index.qmd#rem-scheme-curves-recall` @ `659046d7f13ad754bd0e36712b5fe02840fd1035`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 659046d7f13ad754bd0e36712b5fe02840fd1035.
 -/
 
 public section

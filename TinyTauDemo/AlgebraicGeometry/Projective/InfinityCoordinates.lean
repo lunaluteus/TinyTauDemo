@@ -17,7 +17,8 @@ import TauCeti.RingTheory.MvPolynomial.Homogeneous
 Reflecting every coordinate at the same degree `M` implements the substitution
 `s^M p(s⁻¹)`. This preserves the unit ideal of the coordinates and every homogeneous
 equation that they satisfy.
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ bfa7759fd8ba44b8e13df934ebe5c27f37f987eb`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ bfa7759fd8ba44b8e13df934ebe5c27f37f987eb.
 -/
 
 public section

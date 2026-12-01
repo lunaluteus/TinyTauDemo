@@ -24,7 +24,8 @@ maps into the characteristic-p model by a surjective closed immersion, identifyi
 the nilradical subscheme with the projective line. The base-change and residue
 field isomorphisms give both conclusions for the scheme-theoretic fibre at `(p)`.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `cee501fadd7e1d00992825b62fa0edeae19d4e50`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ cee501fadd7e1d00992825b62fa0edeae19d4e50.
 -/
 
 public section

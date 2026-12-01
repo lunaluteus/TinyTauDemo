@@ -16,7 +16,8 @@ If the S-units realize every local unit power class at T, a radical that is
 a local p-th power at S and infinity, and is a unit outside S and T, is a
 global p-th power. This specializes Milne VII, Proposition 6.10.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4b1f3f0413961ce8beedec28624e3b30bc10505f`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4b1f3f0413961ce8beedec28624e3b30bc10505f.
 -/
 
 public section

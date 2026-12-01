@@ -19,7 +19,8 @@ residue ratio against the maximal real subfield. In an odd-prime cyclotomic
 field the real-unit index is one and the number of roots of unity is twice
 the conductor.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4e4554e0be56c8c2d2c6edbca48ac7d6ed9e4f16`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4e4554e0be56c8c2d2c6edbca48ac7d6ed9e4f16.
 -/
 
 public section

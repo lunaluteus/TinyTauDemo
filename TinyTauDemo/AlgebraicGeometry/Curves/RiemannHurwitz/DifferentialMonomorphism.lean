@@ -22,7 +22,8 @@ A dominant morphism of curves in characteristic zero induces a separable
 extension at the generic point. The pullback of the target differential sheaf
 is invertible, so injectivity at the generic stalk gives a monomorphism.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `6a5e0c4054932c37eb1c977c31a738196704b232`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 6a5e0c4054932c37eb1c977c31a738196704b232.
 -/
 
 public section

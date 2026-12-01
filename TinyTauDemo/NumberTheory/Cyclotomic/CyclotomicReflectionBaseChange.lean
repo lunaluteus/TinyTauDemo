@@ -18,7 +18,8 @@ unramifiedness of a cyclic prime-degree extension of the real subfield.
 Kummer reflection then gives a divisor of the relative norm kernel and
 the ordinary Bernoulli numerator criterion.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77.
 -/
 
 public section

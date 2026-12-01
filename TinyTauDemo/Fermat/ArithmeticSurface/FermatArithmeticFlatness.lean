@@ -24,7 +24,8 @@ import TauCeti.RingTheory.KrullDimension.Integral
 Each of the three standard charts is presented by a monic polynomial over
 an affine line. Each chart is flat over the integers and has Krull dimension two.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `027c4b61e59169b60bcae3dd1dcdf45fdd82d1f4`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ 027c4b61e59169b60bcae3dd1dcdf45fdd82d1f4.
 -/
 
 public section

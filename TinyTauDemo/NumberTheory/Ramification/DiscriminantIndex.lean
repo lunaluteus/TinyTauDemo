@@ -13,7 +13,8 @@ public import TauCeti.NumberTheory.NumberField.Index.Discriminant
 The polynomial discriminant is related to the field discriminant by the square of the
 cardinality of the additive quotient by the generated order. Casting this identity to
 the rationals gives the discriminant of the rational power basis.
-See `/roadmap/index.qmd#rem-ramification-disc-recall @ ac966279dffb3868e9777cbeb736cfbe55a73f63`.
+See [roadmap](../roadmap/index.html#rem-ramification-disc-recall)
+@ ac966279dffb3868e9777cbeb736cfbe55a73f63.
 -/
 
 public section

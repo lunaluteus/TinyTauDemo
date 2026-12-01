@@ -18,7 +18,8 @@ affine coordinate generates the maximal ideal. The difference `x - a` is
 a unit times its `n`th power. At a point `(a, b)` with `b ≠ 0`, the
 first coordinate difference `x - a` generates the maximal ideal.
 
-See `/roadmap/index.qmd#prp-fermat-genus` @ `0adb09d1c1175fedb866e25f57c50df3018f6da8`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ 0adb09d1c1175fedb866e25f57c50df3018f6da8.
 -/
 
 public section

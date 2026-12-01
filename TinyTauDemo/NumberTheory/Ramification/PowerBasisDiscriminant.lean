@@ -15,7 +15,8 @@ import Mathlib.RingTheory.Polynomial.Tower
 Mathlib's embeddings formula `Algebra.discr_powerBasis_eq_prod` writes this discriminant as
 a product of squared conjugate differences. The formulas below also express it as a determinant
 of traces of powers and as a signed norm of the derivative of the integral minimal polynomial.
-See `/roadmap/index.qmd#rem-ramification-disc-recall @ ac966279dffb3868e9777cbeb736cfbe55a73f63`.
+See [roadmap](../roadmap/index.html#rem-ramification-disc-recall)
+@ ac966279dffb3868e9777cbeb736cfbe55a73f63.
 -/
 
 public section

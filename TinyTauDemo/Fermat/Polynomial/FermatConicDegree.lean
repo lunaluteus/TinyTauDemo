@@ -14,7 +14,8 @@ import Mathlib.Tactic.Ring
 The primitive Pythagorean coordinates have degree two and extend to a
 morphism with function-field degree one.
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall` @ `908a59d4524abf373e750d7aa89b7fb264e01000`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 908a59d4524abf373e750d7aa89b7fb264e01000.
 -/
 
 public section

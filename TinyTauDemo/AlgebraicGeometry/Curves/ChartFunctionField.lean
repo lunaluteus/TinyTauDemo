@@ -11,7 +11,8 @@ public import Mathlib.AlgebraicGeometry.FunctionField
 /-!
 # The generic point of an affine chart
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ b87f50dc05d3e4cdf59e8fd97e1a93d6eb8e8bc8`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ b87f50dc05d3e4cdf59e8fd97e1a93d6eb8e8bc8.
 -/
 
 public section

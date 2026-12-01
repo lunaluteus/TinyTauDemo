@@ -18,7 +18,8 @@ index agrees with the index of the map on local rings. Reindexing the tame
 different therefore gives a Weil divisor with coefficients equal to the
 lengths of the actual relative differential stalks.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `f59d0ca264bd30e7f0d1b6748710096b3da07d71`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ f59d0ca264bd30e7f0d1b6748710096b3da07d71.
 -/
 
 public section

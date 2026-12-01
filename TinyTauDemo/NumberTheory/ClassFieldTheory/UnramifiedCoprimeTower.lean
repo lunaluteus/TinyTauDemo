@@ -12,7 +12,8 @@ import Mathlib.NumberTheory.RamificationInertia.Galois
 /-!
 # Unramifiedness in a coprime compositum
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77.
 -/
 
 public section

@@ -17,7 +17,8 @@ divisibility to the ordinary Bernoulli numerator test. The cokernel of the class
 norm has order prime to the conductor, so the reduction only needs the size
 of the kernel.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `9c6724bb1701e787d07354e649919213e3c27e1a`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 9c6724bb1701e787d07354e649919213e3c27e1a.
 -/
 
 public section

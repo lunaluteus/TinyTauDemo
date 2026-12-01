@@ -15,7 +15,8 @@ The cokernel of the pullback map on differential sheaves represents derivations
 over the morphism. The stalk of this cokernel is the relative Kähler differential
 module of the map on local rings.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `866d7919b0ef1ac3e973d5c6b7b8fc759727d68e`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 866d7919b0ef1ac3e973d5c6b7b8fc759727d68e.
 -/
 
 public section

@@ -18,7 +18,8 @@ the requisite primitive root of unity. Scalar extension therefore preserves
 the product of the first generalized Bernoulli numbers of the odd characters.
 The p-adic realization detects prime divisibility in the scaled complex product.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `9c6724bb1701e787d07354e649919213e3c27e1a`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 9c6724bb1701e787d07354e649919213e3c27e1a.
 -/
 
 public section

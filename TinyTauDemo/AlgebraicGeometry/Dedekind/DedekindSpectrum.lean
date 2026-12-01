@@ -17,8 +17,8 @@ public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 The generic residue field is the fraction field. At a nonzero prime, the stalk
 is a discrete valuation ring and its order is the inverse adic valuation.
-See `/roadmap/index.qmd#rem-scheme-dedekind` @
-`26c70d14054d806f59c50c3fd58695904527c61d`.
+See [roadmap](../roadmap/index.html#rem-scheme-dedekind)
+@ 26c70d14054d806f59c50c3fd58695904527c61d.
 -/
 
 public section

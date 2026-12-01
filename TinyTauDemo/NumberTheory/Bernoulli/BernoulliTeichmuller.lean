@@ -19,7 +19,8 @@ Kummer's first congruence then detects their divisibility by the prime from
 the Bernoulli numerators of the corresponding small even indices. The exceptional
 character contributes a first Bernoulli number of valuation minus one.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4e4554e0be56c8c2d2c6edbca48ac7d6ed9e4f16`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4e4554e0be56c8c2d2c6edbca48ac7d6ed9e4f16.
 -/
 
 public section

@@ -16,7 +16,8 @@ The closed fibre in residue characteristic not dividing the degree is smooth
 of relative dimension one. In prime degree, the fibre at the exponent is the
 unique nonreduced fibre among the closed points.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `40dfab7e513657bb92e859b30e7ad8f1b8c18a2d`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ 40dfab7e513657bb92e859b30e7ad8f1b8c18a2d.
 -/
 
 public section

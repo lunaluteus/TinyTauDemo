@@ -13,7 +13,8 @@ public import TauCeti.FieldTheory.FunctionField.Differential.RatFunc.Basic
 
 Over algebraically closed constants of characteristic zero, each place has degree one
 and its contribution to the different is its ramification index minus one.
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall @ 1c4dad461408b9adac6d5698769a2b616a9cc434`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 1c4dad461408b9adac6d5698769a2b616a9cc434.
 -/
 
 public section

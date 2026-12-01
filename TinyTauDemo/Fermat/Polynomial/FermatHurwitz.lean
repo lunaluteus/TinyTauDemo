@@ -21,7 +21,8 @@ The two normalized coordinates would generate the positive-genus function field 
 curve inside the rational function field. Tau Ceti's Riemann–Hurwitz genus comparison excludes
 that inclusion. A primitive polynomial tuple also gives an actual dominant
 morphism over the algebraic closure, contradicting the scheme genus comparison.
-See `/roadmap/index.qmd#thm-flt-geometric` @ `65b292ea5da1634b3c772334122a6faf23a1e68a`.
+See [roadmap](../roadmap/index.html#thm-flt-geometric)
+@ 65b292ea5da1634b3c772334122a6faf23a1e68a.
 -/
 
 namespace TinyTauDemo

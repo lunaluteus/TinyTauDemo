@@ -18,7 +18,8 @@ The computation in the normalized affine coordinates gives the pullback
 of the maximal ideal on the scheme stalk. The projection has index `n`
 at `[a : 0 : 1]` when `a^n = 1`, and index one at `[a : b : 1]` when `b ≠ 0`.
 
-See `/roadmap/index.qmd#prp-fermat-genus` @ `0adb09d1c1175fedb866e25f57c50df3018f6da8`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ 0adb09d1c1175fedb866e25f57c50df3018f6da8.
 -/
 
 public section

@@ -19,7 +19,8 @@ The first fundamental inequality supplies the Frobenius generation hypothesis
 in the basis extraction. For the Kummer field of S-units, every place outside S
 is unramified when S contains the places above the prime exponent.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4b1f3f0413961ce8beedec28624e3b30bc10505f`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4b1f3f0413961ce8beedec28624e3b30bc10505f.
 -/
 
 public section

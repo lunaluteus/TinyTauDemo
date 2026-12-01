@@ -16,7 +16,8 @@ import Mathlib.LinearAlgebra.Basis.Basic
 
 A lift of the cyclotomic residue class yields a rational integer representative for a
 prime power. Divisibility by the rational prime can also be read from the power basis.
-See `/roadmap/index.qmd#lem-pth-power-congruence @ 6c0f6698381309f3cd30d37ec6e768d5c73ef541`.
+See [roadmap](../roadmap/index.html#lem-pth-power-congruence)
+@ 6c0f6698381309f3cd30d37ec6e768d5c73ef541.
 -/
 
 public section

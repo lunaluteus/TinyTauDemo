@@ -19,7 +19,8 @@ unramified extensions. The ordinary class group controls the remaining
 idele classes. Coprimality with the extension degree makes every idele
 class a norm, so the first fundamental inequality forces degree one.
 
-See `/roadmap/index.qmd#rem-kummer-unit-proof` @ `ccf9193b87c3db948557ea5cf0a099894deb3498`.
+See [roadmap](../roadmap/index.html#rem-kummer-unit-proof)
+@ ccf9193b87c3db948557ea5cf0a099894deb3498.
 
 The proof uses Tau Ceti's finite-idèle description of the class group,
 the placewise norm criterion, and the first fundamental inequality for

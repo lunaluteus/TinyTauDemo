@@ -19,7 +19,8 @@ A nonconstant rational function determines a finite morphism of projective
 lines. Pullback on rational functions is substitution through that function,
 and the degree is the maximum of the degrees of its reduced coordinates.
 
-See `/roadmap/index.qmd#rem-mason-hurwitz-bridge` @ `d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa`.
+See [roadmap](../roadmap/index.html#rem-mason-hurwitz-bridge)
+@ d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa.
 -/
 
 public section

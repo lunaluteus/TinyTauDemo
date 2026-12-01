@@ -19,7 +19,8 @@ When the set of places is taken above a set of ground-field places, the
 Galois action preserves the group of S-units and therefore the Kummer field.
 Any finite set of places can be enlarged to one of this form.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `e74e1464a9abce7e83e565c5ccdf1957b5935bc6`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ e74e1464a9abce7e83e565c5ccdf1957b5935bc6.
 -/
 
 public section

@@ -13,7 +13,8 @@ public import TinyTauDemo.NumberTheory.Bernoulli.BernoulliTeichmuller
 One factor supplies a single denominator of p. The divisibility of the normalized
 product is then detected by the ordinary Bernoulli numerators.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `f606bbe053030c54bf1ead8056feefc1a552d822`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ f606bbe053030c54bf1ead8056feefc1a552d822.
 -/
 
 public section

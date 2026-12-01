@@ -25,7 +25,8 @@ of the prime gives an étale morphism. The scheme-theoretic fibre at the prime
 is the spectrum of a truncated polynomial ring over its residue field.
 Its nonreducedness makes the complement of the prime the largest étale base open.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `34239e77e326c658dcbc8f1ce9b3526b80d0405f`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ 34239e77e326c658dcbc8f1ce9b3526b80d0405f.
 -/
 
 public section

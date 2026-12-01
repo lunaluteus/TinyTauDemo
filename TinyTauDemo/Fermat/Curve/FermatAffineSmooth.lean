@@ -17,7 +17,8 @@ import TinyTauDemo.AlgebraicGeometry.Projective.PlaneJacobian
 
 The equation and the two partial derivatives generate the unit ideal on each
 chart. The Jacobian criterion then gives relative dimension one and smoothness.
-See `/roadmap/index.qmd#prp-fermat-genus` @ `b2c9a29565e4747906e07cca00173aa6354b72f0`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ b2c9a29565e4747906e07cca00173aa6354b72f0.
 -/
 
 public section

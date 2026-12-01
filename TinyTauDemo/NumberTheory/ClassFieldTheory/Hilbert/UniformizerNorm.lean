@@ -18,7 +18,8 @@ The norm of a single uniformizer idele has order equal to the residue degree at 
 prime. Thus a character that kills integral finite ideles reads the same value from all
 uniformizer ideles at primes over the same place of a Galois base extension.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `e74e1464a9abce7e83e565c5ccdf1957b5935bc6`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ e74e1464a9abce7e83e565c5ccdf1957b5935bc6.
 -/
 
 public section

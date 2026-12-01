@@ -14,7 +14,8 @@ import Mathlib.NumberTheory.FLT.MasonStothers
 Mathlib's `Polynomial.abc` gives either the degree bound or zero derivatives. In
 characteristic zero, the nonconstant hypothesis excludes the second case.
 For `a + b = c`, coprimality of `a` and `b` implies pairwise coprimality.
-See `/roadmap/index.qmd#thm-mason-stothers @ 5fcc91096c22183372a667d09b61a33cf8734ceb`.
+See [roadmap](../roadmap/index.html#thm-mason-stothers)
+@ 5fcc91096c22183372a667d09b61a33cf8734ceb.
 -/
 
 namespace Polynomial

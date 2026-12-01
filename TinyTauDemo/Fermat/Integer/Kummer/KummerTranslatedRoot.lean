@@ -16,8 +16,8 @@ import Mathlib.Algebra.Polynomial.Degree.Domain
 
 Dividing the coefficients of `(πX + 1)^p - U` by `π^p` gives a monic equation
 for `(r - 1) / π` when `r^p = U`, `π^(p-1) ∣ p`, and `π^p ∣ U - 1`.
-See `/roadmap/index.qmd#rem-kummer-unit-proof` @
-`908896c23e184ab55914aea0b3d6bbacbdcae5d2`.
+See [roadmap](../roadmap/index.html#rem-kummer-unit-proof)
+@ 908896c23e184ab55914aea0b3d6bbacbdcae5d2.
 -/
 
 public section

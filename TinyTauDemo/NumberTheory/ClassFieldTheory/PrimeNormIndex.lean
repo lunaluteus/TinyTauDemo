@@ -21,7 +21,8 @@ The Kummer norm bound applies to all prime-degree extensions after adjoining roo
 Descent through the auxiliary extension gives the norm index over the original base. The two
 fundamental inequalities then give vanishing of the first idele-class cohomology of finite layers.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

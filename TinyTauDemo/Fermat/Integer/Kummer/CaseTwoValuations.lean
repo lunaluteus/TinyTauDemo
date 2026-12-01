@@ -16,8 +16,8 @@ import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 Dividing each linear factor by the cyclotomic prime generator gives all residues
 in the residue field. The quotient with zero residue determines the distinguished
-factor. See `/roadmap/index.qmd#lem-case2-valuations` @
-`1fb7542d166b622a63097a00bf396ccfefcce073`.
+factor. See [roadmap](../roadmap/index.html#lem-case2-valuations)
+@ 1fb7542d166b622a63097a00bf396ccfefcce073.
 -/
 
 public section

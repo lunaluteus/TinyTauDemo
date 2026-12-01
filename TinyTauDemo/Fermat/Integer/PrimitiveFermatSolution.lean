@@ -11,7 +11,8 @@ public import Mathlib.RingTheory.Coprime.Basic
 # Primitive Fermat solutions
 
 This module defines the primitive triples common to the integer and polynomial Fermat equations.
-See `/roadmap/index.qmd#def-primitive-solution @ e8657a4ef437e8f0f5e42d5e79b3f71aed4adc7f`.
+See [roadmap](../roadmap/index.html#def-primitive-solution)
+@ e8657a4ef437e8f0f5e42d5e79b3f71aed4adc7f.
 -/
 
 namespace TinyTauDemo

@@ -18,7 +18,8 @@ If a prime divides the class number, the ordinary class group maps onto a cyclic
 of that order. Composing with the ideal class of a finite idele gives a prime-index
 quotient of the idele class group that kills ideles integral at every finite place.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 9e49cf86a2f12f4c30fb1657d2e228b79f3a2a77.
 -/
 
 public section

@@ -18,7 +18,8 @@ The ratio of the Dedekind zeta functions of a prime cyclotomic field and
 its maximal real subfield is the product over the odd characters. Its
 right limit at one gives the ratio of the residues.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `19d05f674280fce4d59c513fd4da7aafdc84ca61`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 19d05f674280fce4d59c513fd4da7aafdc84ca61.
 -/
 
 public section

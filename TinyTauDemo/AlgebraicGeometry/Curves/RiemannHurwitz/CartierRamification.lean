@@ -27,7 +27,8 @@ product of the source with the divisor sheaf. For pullback of differentials on
 smooth proper curves in characteristic zero, the multiplicities of this divisor
 are the local ramification indices minus one.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `f59d0ca264bd30e7f0d1b6748710096b3da07d71`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ f59d0ca264bd30e7f0d1b6748710096b3da07d71.
 -/
 
 public section

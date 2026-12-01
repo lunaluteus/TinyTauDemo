@@ -19,7 +19,8 @@ For a local map of smooth curve rings the differential of a uniformizer
 pulls back to a unit times the uniformizer to the ramification exponent
 minus one. The transitivity sequence identifies the relative differentials
 with the quotient by that power of the maximal ideal.
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall @ 86aa35292310f4aab67f58a8b69693bf1ec59284`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 86aa35292310f4aab67f58a8b69693bf1ec59284.
 -/
 
 public section

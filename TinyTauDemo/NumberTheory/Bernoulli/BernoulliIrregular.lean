@@ -18,7 +18,8 @@ numerator congruent to three modulo four. Kummer's congruence produces
 a prime outside any prescribed finite set and reduces the index to
 the range of the Bernoulli numerator test.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `60aea9909644d4d0d0ae3a81b56460003cbcd3b6`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 60aea9909644d4d0d0ae3a81b56460003cbcd3b6.
 -/
 
 public section

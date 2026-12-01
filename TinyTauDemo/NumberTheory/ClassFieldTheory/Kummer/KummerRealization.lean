@@ -17,7 +17,8 @@ with the character kernel.
 
 See J. S. Milne, *Class Field Theory*, VII, Lemma 9.3.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `9fa8b1e51d60a6568520e89a452494ca038d4a2a`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 9fa8b1e51d60a6568520e89a452494ca038d4a2a.
 -/
 
 public section

@@ -19,7 +19,8 @@ The ordinary S-unit Kummer field supplies auxiliary Frobenius basis places.
 They give the local unit approximation required by the auxiliary idele index
 computation, which bounds the norm index by the degree of the subfield.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4b1f3f0413961ce8beedec28624e3b30bc10505f`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4b1f3f0413961ce8beedec28624e3b30bc10505f.
 -/
 
 public section

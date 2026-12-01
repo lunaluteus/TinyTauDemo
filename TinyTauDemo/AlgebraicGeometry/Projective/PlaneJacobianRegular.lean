@@ -19,7 +19,8 @@ The degree-one expansion at an affine point detects membership in the square
 of its maximal ideal. The regular local hypersurface criterion then gives the
 Jacobian converse on the projective charts.
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall` @ `b66bcc7d88f40dba3595163ba382bdb7ff736e7b`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ b66bcc7d88f40dba3595163ba382bdb7ff736e7b.
 -/
 
 public section

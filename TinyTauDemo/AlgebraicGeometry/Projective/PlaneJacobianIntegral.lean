@@ -16,7 +16,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 /-!
 # Integrality and dimension of nonsingular projective plane curves
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ ce3fed2d7209ae176aaa251ce23f48d13fd004d5`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ ce3fed2d7209ae176aaa251ce23f48d13fd004d5.
 -/
 
 public section

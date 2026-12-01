@@ -18,7 +18,8 @@ import Mathlib.Tactic.NormNum
 A dominant morphism of proper regular curves induces a finite extension of
 their function fields. Comparing genera and reindexing the different by the
 codimension-one points gives the scheme formula.
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `65b292ea5da1634b3c772334122a6faf23a1e68a`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 65b292ea5da1634b3c772334122a6faf23a1e68a.
 -/
 
 public section

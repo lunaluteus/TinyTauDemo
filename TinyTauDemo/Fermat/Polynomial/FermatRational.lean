@@ -13,7 +13,8 @@ public import TinyTauDemo.Fermat.Integer.PrimitiveFermatSolution
 
 Dividing by the last coordinate puts a solution on the affine chart of the Fermat curve.
 Pairwise coprimality forces the first normalized coordinate to be transcendental.
-See `/roadmap/index.qmd#thm-flt-geometric @ 043043ffcec6f4232273321a224bc7d77c9ec441`.
+See [roadmap](../roadmap/index.html#thm-flt-geometric)
+@ 043043ffcec6f4232273321a224bc7d77c9ec441.
 -/
 
 open Polynomial

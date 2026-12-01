@@ -14,7 +14,8 @@ import Mathlib.RingTheory.DedekindDomain.Dvr
 
 For an extension of discrete valuation rings, the local length formula
 uses the ramification index of the target maximal ideal.
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `86aa35292310f4aab67f58a8b69693bf1ec59284`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 86aa35292310f4aab67f58a8b69693bf1ec59284.
 -/
 
 public section

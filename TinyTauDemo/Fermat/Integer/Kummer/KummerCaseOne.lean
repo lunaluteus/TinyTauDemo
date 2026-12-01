@@ -18,8 +18,8 @@ import TinyTauDemo.NumberTheory.Cyclotomic.CyclotomicUnits
 For primes above three, reduce the cyclotomic linear factor modulo the exponent
 and compare it with its conjugate. The resulting relation among at most four
 powers of the primitive root forces the coordinates to agree modulo the exponent.
-Use cubes modulo nine for exponent three. See `/roadmap/index.qmd#thm-kummer-case-1` @
-`e35b3ba0aa8b46c5d4439d13defc2c2ec6c1a0cb`.
+Use cubes modulo nine for exponent three. See [roadmap](../roadmap/index.html#thm-kummer-case-1)
+@ e35b3ba0aa8b46c5d4439d13defc2c2ec6c1a0cb.
 -/
 
 public section

@@ -21,7 +21,8 @@ Enlarge the finite set of Kummer places to lie over a set of places of the origi
 Frobenius on uniformizer ideles proves invariance of the realized character under conjugation.
 Transfer gives the cyclic extension over the original field and descends unramifiedness.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `e74e1464a9abce7e83e565c5ccdf1957b5935bc6`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ e74e1464a9abce7e83e565c5ccdf1957b5935bc6.
 -/
 
 public section

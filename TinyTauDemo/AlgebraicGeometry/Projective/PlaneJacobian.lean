@@ -14,7 +14,8 @@ import TauCeti.RingTheory.Smooth.Jacobian
 
 The affine criterion generalizes the presentation proof for the Fermat charts.
 It uses Tau Ceti's smoothness criterion after inverting a Jacobian minor.
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ ce3fed2d7209ae176aaa251ce23f48d13fd004d5`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ ce3fed2d7209ae176aaa251ce23f48d13fd004d5.
 -/
 
 public section

@@ -23,7 +23,8 @@ The rational differential of the affine coordinate identifies the relative
 Kähler sheaf with the divisor sheaf of minus twice the point at infinity.
 The canonical degree is minus two and the genus is zero.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `f0a3b3dec25a0c6b0b6f61e1f6b1a5be8ffec3f1`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ f0a3b3dec25a0c6b0b6f61e1f6b1a5be8ffec3f1.
 -/
 
 public section

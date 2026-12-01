@@ -18,7 +18,8 @@ the square root of the conductor. The completed functional equation compares
 the absolute value at one with the generalized Bernoulli value of the inverse
 character at zero. Inversion permutes the odd characters.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `19d05f674280fce4d59c513fd4da7aafdc84ca61`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 19d05f674280fce4d59c513fd4da7aafdc84ca61.
 -/
 
 public section

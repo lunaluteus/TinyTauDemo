@@ -19,7 +19,8 @@ To recover a triple, restrict a section to the rational generic point, normalize
 in a standard chart, then clear denominators primitively. Separatedness makes
 the reconstructed section equal to the original.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `60c5097c3d45c49d5822159e0efd14f6846b1f9f`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ 60c5097c3d45c49d5822159e0efd14f6846b1f9f.
 -/
 
 public section

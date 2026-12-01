@@ -16,7 +16,8 @@ import TinyTauDemo.Fermat.ArithmeticSurface.FermatArithmeticIntegrality
 Scalar extension of the integer Fermat hypersurface gives the Fermat
 hypersurface over the new coefficient ring, including in positive characteristic.
 
-See `/roadmap/index.qmd#rem-arithmetic-surface` @ `cee501fadd7e1d00992825b62fa0edeae19d4e50`.
+See [roadmap](../roadmap/index.html#rem-arithmetic-surface)
+@ cee501fadd7e1d00992825b62fa0edeae19d4e50.
 -/
 
 public section

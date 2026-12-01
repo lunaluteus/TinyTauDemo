@@ -15,7 +15,8 @@ import Mathlib.Tactic.Ring
 For the pairwise coprime triple `X`, `X + 1`, `2X + 1`, the rational
 function `X / (2X + 1)` has residue `1 / 2` at infinity.
 
-See `/roadmap/index.qmd#rem-mason-hurwitz-bridge` @ `d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa`.
+See [roadmap](../roadmap/index.html#rem-mason-hurwitz-bridge)
+@ d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa.
 -/
 
 public section

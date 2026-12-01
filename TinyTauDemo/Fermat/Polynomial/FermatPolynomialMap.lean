@@ -17,7 +17,8 @@ import TauCeti.RingTheory.MvPolynomial.Homogeneous
 The homogeneous coordinate homomorphism sends the Fermat equation to zero and
 the irrelevant ideal to the unit ideal. This gives an affine-line morphism
 to the projective Fermat scheme and identifies its inverse images of the standard charts.
-See `/roadmap/index.qmd#rem-scheme-curves-recall @ 1b6500902fe7ada276d02c819b982144f0c4070f`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 1b6500902fe7ada276d02c819b982144f0c4070f.
 -/
 
 public section

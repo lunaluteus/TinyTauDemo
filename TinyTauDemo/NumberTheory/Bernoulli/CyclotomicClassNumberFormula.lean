@@ -20,7 +20,8 @@ odd L-values at one. Combine the odd functional equation with the explicit
 class-number expression of the residue ratio to obtain the relative
 class-number formula, up to sign, and the criterion for the norm kernel.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `19d05f674280fce4d59c513fd4da7aafdc84ca61`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 19d05f674280fce4d59c513fd4da7aafdc84ca61.
 -/
 
 public section

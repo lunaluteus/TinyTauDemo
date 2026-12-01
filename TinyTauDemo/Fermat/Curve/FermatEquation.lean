@@ -13,7 +13,8 @@ public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 The Fermat polynomial on projective coordinates is homogeneous of the stated degree and has
 no nonzero point where all partial derivatives vanish in characteristic zero.
-See `/roadmap/index.qmd#prp-fermat-genus @ 40dfab7e513657bb92e859b30e7ad8f1b8c18a2d`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ 40dfab7e513657bb92e859b30e7ad8f1b8c18a2d.
 -/
 
 namespace TinyTauDemo

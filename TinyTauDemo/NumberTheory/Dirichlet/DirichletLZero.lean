@@ -21,7 +21,8 @@ Summation by parts bounds the tails uniformly for real exponents near one.
 The Hurwitz functional equation gives the value at zero, and summing over residue
 classes gives the first generalized Bernoulli value of a nontrivial character.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `3bebb147c3a76444954737508df190ace8972ff7`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 3bebb147c3a76444954737508df190ace8972ff7.
 -/
 
 public section

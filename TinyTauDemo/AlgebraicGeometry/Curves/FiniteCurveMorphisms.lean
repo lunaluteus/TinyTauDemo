@@ -19,7 +19,8 @@ A morphism between proper integral curves over a field is proper. A dominant mor
 finite fibres, hence is finite by Zariski's main theorem, and its closed dense image is the
 entire target. A morphism with two distinct image points is dominant.
 
-See `/roadmap/index.qmd#thm-riemann-hurwitz-recall` @ `65b292ea5da1634b3c772334122a6faf23a1e68a`.
+See [roadmap](../roadmap/index.html#thm-riemann-hurwitz-recall)
+@ 65b292ea5da1634b3c772334122a6faf23a1e68a.
 -/
 
 public section

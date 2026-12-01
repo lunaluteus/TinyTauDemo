@@ -20,7 +20,8 @@ cardinality, so a Frobenius basis gives surjectivity.
 
 See J. S. Milne, *Class Field Theory*, VII, Lemma 6.9.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `4b1f3f0413961ce8beedec28624e3b30bc10505f`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 4b1f3f0413961ce8beedec28624e3b30bc10505f.
 -/
 
 public section

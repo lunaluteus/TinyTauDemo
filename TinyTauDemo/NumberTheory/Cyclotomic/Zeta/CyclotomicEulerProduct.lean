@@ -15,7 +15,8 @@ The Dedekind Euler product can be grouped over rational primes using the
 fibers of contraction. A local factorization then gives a quotient of
 Dedekind zeta functions as a finite product of Dirichlet series.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `19d05f674280fce4d59c513fd4da7aafdc84ca61`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 19d05f674280fce4d59c513fd4da7aafdc84ca61.
 -/
 
 public section

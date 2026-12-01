@@ -15,7 +15,8 @@ A prime divisor of the real cyclotomic class number gives an unramified cyclic
 extension of the real field. Kummer reflection then gives the same Bernoulli
 numerator obstruction as divisibility of the relative class-group norm kernel.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `e74e1464a9abce7e83e565c5ccdf1957b5935bc6`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ e74e1464a9abce7e83e565c5ccdf1957b5935bc6.
 -/
 
 public section

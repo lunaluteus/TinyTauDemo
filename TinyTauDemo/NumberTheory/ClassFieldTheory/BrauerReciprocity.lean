@@ -16,7 +16,8 @@ import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
 Vanishing of first idele-class cohomology in a finite Galois splitting field gives injectivity of
 Brauer localization. The sum formula follows from this injectivity.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

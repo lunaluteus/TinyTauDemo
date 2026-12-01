@@ -17,7 +17,8 @@ import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 
 The charts and smoothness criterion for a general projective hypersurface
 specialize to the Fermat equation.
-See `/roadmap/index.qmd#prp-fermat-genus` @ `40dfab7e513657bb92e859b30e7ad8f1b8c18a2d`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ 40dfab7e513657bb92e859b30e7ad8f1b8c18a2d.
 -/
 
 public section

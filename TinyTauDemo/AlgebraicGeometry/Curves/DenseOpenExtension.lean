@@ -15,7 +15,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 
 The generic-point restriction determines a morphism on a dense open. Properness
 extends it through the valuation rings of the curve and separatedness gives uniqueness.
-See `/roadmap/index.qmd#rem-scheme-curves-recall` @ `b66bcc7d88f40dba3595163ba382bdb7ff736e7b`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ b66bcc7d88f40dba3595163ba382bdb7ff736e7b.
 -/
 
 public section

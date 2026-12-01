@@ -18,7 +18,8 @@ Characters of the real subfield pull back to the even characters. Restricting
 Frobenius computes the inertia degree away from the conductor. At the
 conductor, both fields have a single factor of residue degree one.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `19d05f674280fce4d59c513fd4da7aafdc84ca61`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 19d05f674280fce4d59c513fd4da7aafdc84ca61.
 -/
 
 public section

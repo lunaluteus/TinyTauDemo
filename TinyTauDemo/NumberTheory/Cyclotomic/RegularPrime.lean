@@ -15,7 +15,8 @@ import Mathlib.GroupTheory.Perm.Cycle.Type
 Regularity is the condition that the cyclotomic class group has no nontrivial prime torsion.
 The definition uses the ring of integers of the cyclotomic field through its class number.
 Equivalently, a fractional ideal is principal whenever its pth power is principal.
-See `/roadmap/index.qmd#def-regular-prime` @ `bf7f5564b71833b39d09f2fe3230b9c22ec609e0`.
+See [roadmap](../roadmap/index.html#def-regular-prime)
+@ bf7f5564b71833b39d09f2fe3230b9c22ec609e0.
 -/
 
 public section

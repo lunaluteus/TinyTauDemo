@@ -14,7 +14,8 @@ import Mathlib.RingTheory.Coprime.Lemmas
 /-!
 # Reduction to exponent four and odd primes
 
-See `/roadmap/index.qmd#prp-exponent-reduction @ 35cb4ed96954440f1494cafff5328e94563abb4b`.
+See [roadmap](../roadmap/index.html#prp-exponent-reduction)
+@ 35cb4ed96954440f1494cafff5328e94563abb4b.
 -/
 
 namespace TinyTauDemo

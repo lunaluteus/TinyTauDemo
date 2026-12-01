@@ -17,7 +17,8 @@ and the Galois action in `Polynomial.cyclotomic.irreducible_rat`,
 We identify the ramified ideal and residue field using the generator `1 - ζ`.
 The ramification index and residue degree are computed in Mathlib's
 `IsCyclotomicExtension.Rat.ramificationIdx_eq_of_prime` and `inertiaDeg_eq_of_prime`.
-See `/roadmap/index.qmd#prp-cyclotomic-ramification @ 4b39b0e1282d8246130146d6ab52909c731e7469`.
+See [roadmap](../roadmap/index.html#prp-cyclotomic-ramification)
+@ 4b39b0e1282d8246130146d6ab52909c731e7469.
 -/
 
 namespace IsPrimitiveRoot

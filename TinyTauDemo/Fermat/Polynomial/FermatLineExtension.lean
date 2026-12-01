@@ -11,7 +11,8 @@ public import TinyTauDemo.Fermat.Polynomial.FermatPolynomialMap
 /-!
 # Extending polynomial Fermat coordinates to the projective line
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall` @ `659046d7f13ad754bd0e36712b5fe02840fd1035`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 659046d7f13ad754bd0e36712b5fe02840fd1035.
 -/
 
 public section

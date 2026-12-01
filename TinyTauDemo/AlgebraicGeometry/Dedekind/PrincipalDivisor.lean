@@ -14,7 +14,8 @@ import TauCeti.RingTheory.DedekindDomain.Factorization
 
 Mathlib's multiplicative valuation is the exponential of the negative additive order.
 The formula follows from Tau Ceti's `FractionalIdeal.count_toPrincipalIdeal_eq_neg_log_valuation`.
-See `/roadmap/index.qmd#rem-scheme-dedekind @ 03c4debea0506c626cb05b3cca9d44b387a26cd7`.
+See [roadmap](../roadmap/index.html#rem-scheme-dedekind)
+@ 03c4debea0506c626cb05b3cca9d44b387a26cd7.
 -/
 
 open IsDedekindDomain

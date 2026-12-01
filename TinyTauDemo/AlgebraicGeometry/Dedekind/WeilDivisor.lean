@@ -15,7 +15,8 @@ import TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic
 The exponents of the height-one primes identify the group of nonzero fractional ideals with
 the free abelian group on the height-one spectrum. We express Tau Ceti's
 `WeilDivisor.fractionalIdealDivisorAddEquiv` using the multiplicative group of ideals.
-See `/roadmap/index.qmd#rem-scheme-dedekind @ 03c4debea0506c626cb05b3cca9d44b387a26cd7`.
+See [roadmap](../roadmap/index.html#rem-scheme-dedekind)
+@ 03c4debea0506c626cb05b3cca9d44b387a26cd7.
 -/
 
 public section

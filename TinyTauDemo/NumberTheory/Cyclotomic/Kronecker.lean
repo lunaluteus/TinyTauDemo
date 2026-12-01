@@ -11,7 +11,8 @@ public import Mathlib.GroupTheory.OrderOfElement
 /-!
 # Roots of unity in the ring of integers
 
-See `/roadmap/index.qmd#lem-kronecker-unit @ 5ad4234153507a4b6fef8ac8fd91d6c998dfc7db`.
+See [roadmap](../roadmap/index.html#lem-kronecker-unit)
+@ 5ad4234153507a4b6fef8ac8fd91d6c998dfc7db.
 -/
 
 open scoped NumberField

@@ -19,7 +19,8 @@ The primitive root generates the ring of integers over the maximal real subfield
 integers. Its quadratic minimal polynomial has derivative `ζ - ζ⁻¹` at the root, and this
 derivative generates a different of absolute norm `p`.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `f606bbe053030c54bf1ead8056feefc1a552d822`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ f606bbe053030c54bf1ead8056feefc1a552d822.
 -/
 
 public section

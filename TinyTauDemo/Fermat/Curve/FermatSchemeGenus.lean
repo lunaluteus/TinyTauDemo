@@ -16,7 +16,8 @@ import TinyTauDemo.AlgebraicGeometry.Curves.RiemannHurwitz.SchemeHurwitz
 /-!
 # The genus of the projective Fermat curve
 
-See `/roadmap/index.qmd#prp-fermat-genus` @ `fbc988a5bcd0d78cdb5b294d62d21b7c0f620a09`.
+See [roadmap](../roadmap/index.html#prp-fermat-genus)
+@ fbc988a5bcd0d78cdb5b294d62d21b7c0f620a09.
 -/
 
 public section

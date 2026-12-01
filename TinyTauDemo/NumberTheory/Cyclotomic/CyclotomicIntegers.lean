@@ -12,7 +12,8 @@ public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 
 Mathlib's `IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton` identifies the
 ring of integers. The calculation below changes the generator from `ζ` to `1 - ζ`.
-See `/roadmap/index.qmd#thm-ring-of-integers @ b2085edbc02b6c8a70cd3a33e73a54dbb0e26de4`.
+See [roadmap](../roadmap/index.html#thm-ring-of-integers)
+@ b2085edbc02b6c8a70cd3a33e73a54dbb0e26de4.
 -/
 
 public section

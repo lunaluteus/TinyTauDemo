@@ -13,7 +13,8 @@ import Mathlib.NumberTheory.FLT.Four
 
 Mathlib's `not_fermat_42` rules out integer solutions with nonzero first and second
 coordinates to `x ^ 4 + y ^ 4 = z ^ 2`. This module applies it to primitive solutions.
-See `/roadmap/index.qmd#thm-fermat-n4 @ 604313ad294d7bf5ccda3184dcdbecd4af677af2`.
+See [roadmap](../roadmap/index.html#thm-fermat-n4)
+@ 604313ad294d7bf5ccda3184dcdbecd4af677af2.
 -/
 
 namespace TinyTauDemo

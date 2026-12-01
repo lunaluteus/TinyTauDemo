@@ -18,7 +18,8 @@ import Mathlib.AlgebraicGeometry.Stalk
 The two charts are affine lines with reciprocal coordinates off their origins.
 A map from the first chart to a proper scheme extends uniquely over the line.
 
-See `/roadmap/index.qmd#rem-scheme-curves-recall` @ `4d403603cffec9de98dce6a57245c0b9a8671286`.
+See [roadmap](../roadmap/index.html#rem-scheme-curves-recall)
+@ 4d403603cffec9de98dce6a57245c0b9a8671286.
 -/
 
 public section

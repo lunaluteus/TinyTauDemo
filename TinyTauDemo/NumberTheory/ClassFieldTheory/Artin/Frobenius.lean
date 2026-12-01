@@ -16,7 +16,8 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.RamificationIndex
 At an unramified prime the decomposition isomorphism identifies arithmetic Frobenius with the
 local Frobenius. The local normalization then evaluates the symbol of a uniformizer.
 
-See `/roadmap/index.qmd#rem-bernoulli-regular` @ `11f797279de2c5c4d311420a804b8cd976ecbb67`.
+See [roadmap](../roadmap/index.html#rem-bernoulli-regular)
+@ 11f797279de2c5c4d311420a804b8cd976ecbb67.
 -/
 
 public section

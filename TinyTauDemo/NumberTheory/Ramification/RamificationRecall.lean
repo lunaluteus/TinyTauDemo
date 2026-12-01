@@ -22,7 +22,8 @@ inertia degrees. If the extended ideal is a power of full degree, this identity 
 the generator of that power to generate the unique prime over the given prime.
 Mathlib gives the factorization and its exponents in `Ideal.map_algebraMap_eq_finsetProd_pow`
 and `Ideal.IsDedekindDomain.ramificationIdx_eq_normalizedFactors_count`.
-See `/roadmap/index.qmd#rem-ramification-disc-recall @ ac966279dffb3868e9777cbeb736cfbe55a73f63`.
+See [roadmap](../roadmap/index.html#rem-ramification-disc-recall)
+@ ac966279dffb3868e9777cbeb736cfbe55a73f63.
 -/
 
 public section

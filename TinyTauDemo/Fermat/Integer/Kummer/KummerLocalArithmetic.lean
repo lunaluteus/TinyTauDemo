@@ -18,8 +18,8 @@ import Mathlib.Tactic.LinearCombination
 The trace of an integer reduces to its residue times the cyclotomic degree.
 The norm expansion at one then lifts a unit congruence to the required power of
 the ramified prime. In the cubic case, the unit classification also shows that
-primitive cubic units have no cube root. See `/roadmap/index.qmd#rem-kummer-unit-proof` @
-`d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa`.
+primitive cubic units have no cube root. See [roadmap](../roadmap/index.html#rem-kummer-unit-proof)
+@ d2c4d4a566aab2eb4ba61e9bb96a4fcd4b9e7eaa.
 -/
 
 public section
